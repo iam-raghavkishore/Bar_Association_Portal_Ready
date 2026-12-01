@@ -1,0 +1,16 @@
+{
+  "name": "bar-association-portal",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/local.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/acceptance.test.mjs",
+    "admin:setup": "node scripts/admin-setup.mjs",
+    "start": "node scripts/local.mjs",
+    "test:load": "node scripts/load.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
